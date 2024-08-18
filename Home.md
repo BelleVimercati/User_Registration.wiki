@@ -23,7 +23,7 @@ Bem-vindo à página inicial da wiki do projeto Django User Registration. Aqui v
 - Design da Interface: Refinado, com foco na experiência do usuário (UX).
 - Banco de Dados: Melhorias na estrutura do banco de dados, com nova opção para otimizar desempenho.
 
-### Lições Aprendidas (na refatoração)
+### 📚 Lições Aprendidas (na refatoração)
 
 #### 1. O Poder de uma Interface Amigável
 
