@@ -7,6 +7,8 @@ Bem-vindo à página inicial da wiki do projeto Django User Registration. Aqui v
 
 ## 🔄 Comparação das Versões
 
+📷 [Comparação com Prints](https://github.com/BelleVimercati/User_Registration/wiki/Comparacao)
+
 ### Versão 1.0 🌱
 
 - Funcionalidade Básica: Registro e listagem de usuários.
